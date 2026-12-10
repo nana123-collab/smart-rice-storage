@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1041949174329",
+    "firebase_url": "https://rice-dispenser-f871b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "rice-dispenser-f871b",
+    "storage_bucket": "rice-dispenser-f871b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1041949174329:android:40b7d0fd27107388727be8",
+        "android_client_info": {
+          "package_name": "com.example.smart_rice_storage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWnhBisRfuKUkpn37jzEpUGJhi92JTQ3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
